@@ -442,8 +442,14 @@ $nav-height-desktop: 80px;
 .offers-title {
     font-size: 1.75rem;
     font-weight: 600;
-    margin-bottom: 1rem;
+    margin-bottom: 0.25rem;
     text-align: center;
+}
+
+.offers-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 1.5rem;
 }
 
 .offers-grid {
@@ -460,13 +466,23 @@ $nav-height-desktop: 80px;
     min-height: 400px;
     display: flex;
     flex-direction: column;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.05);
-    transition: transform .2s ease, box-shadow .2s ease;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+.offer-card.featured {
+    min-height: 440px;
+    border-color: #007bff;
+    box-shadow: 0 12px 40px rgba(34, 197, 94, 0.18);
+}
+
+.offers-grid .offer-card:nth-child(2) {
+    min-height: 440px;
 }
 
 .offer-card:hover {
     transform: translateY(-2px);
-    box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
 }
 
 .offer-card h3 {
@@ -482,19 +498,66 @@ $nav-height-desktop: 80px;
 
 .offer-card ul {
     margin-top: 0.5rem;
+    list-style: none;
+    padding-left: 0;
+}
+
+.offer-card li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #374151;
+    margin: 0.375rem 0;
+}
+
+.offer-card li::before {
+    content: "✔";
+    color: #007bff;
+    font-weight: 700;
+}
+
+.offer-card li.excluded {
+    color: #9ca3af;
+    text-decoration: line-through;
+}
+
+.offer-card li.excluded::before {
+    content: "—";
+    color: #cbd5e1;
+    font-weight: 700;
 }
 
 .offer-card .price {
-    font-size: 1.5rem;
-    font-weight: 700;
-    margin: 0.5rem 0 0.75rem 0;
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+    margin: 0.75rem 0 0.75rem 0;
     text-align: center;
     margin-top: auto;
+    color: #111827;
 }
 
 .purchase-btn {
     width: 100%;
     margin-top: 0;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    color: #111827;
+}
+
+.offer-card .purchase-btn:hover {
+    background-color: #f3f4f6;
+}
+
+.offer-card.featured .purchase-btn {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #ffffff;
+    box-shadow: 0 8px 24px rgba(34, 197, 94, 0.35);
+}
+
+.offer-card.featured .purchase-btn:hover {
+    background-color: #105bac;
 }
 
 .reveal {
@@ -537,4 +600,114 @@ $nav-height-desktop: 80px;
         grid-template-columns: repeat(3, 1fr);
         gap: 1.5rem;
     }
+}
+
+/* Reviews */
+.reviews-section {
+    background: #007bff;
+    margin-top: 2rem;
+}
+
+.reviews-title {
+    text-align: center;
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #fcfcfc;
+}
+
+.review-card {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 1.5rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    text-align: center;
+}
+
+.review-stars {
+    color: #fbbf24;
+    font-size: 1.25rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.review-stars .star-empty {
+    color: #e5e7eb;
+}
+
+.review-text {
+    color: #374151;
+    line-height: 1.7;
+    margin: 0.25rem 0 0.75rem 0;
+}
+
+.review-author {
+    color: #6b7280;
+    font-weight: 600;
+}
+
+/* Map */
+.map-section {
+    background: #ffffff;
+    margin-top: 2rem;
+}
+
+.map-title {
+    text-align: center;
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.map-container {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.map-embed {
+    width: 100%;
+    height: 420px;
+    border: 0;
+    display: block;
+}
+
+@media (max-width: 767.98px) {
+    .map-title { font-size: 1.5rem; }
+    .map-embed { height: 320px; }
+}
+/* Responsive tweaks */
+@media (max-width: 767.98px) {
+    .offers-title { font-size: 1.5rem; }
+    .offers-subtitle { margin-bottom: 1rem; }
+
+    .offers-grid { gap: 0.75rem; }
+
+    .offer-card {
+        min-height: 340px;
+        padding: 1.25rem;
+    }
+
+    .offer-card.featured {
+        min-height: 380px;
+    }
+
+    .offer-card .price {
+        font-size: 1.75rem;
+        margin-top: auto;
+    }
+
+    .review-card {
+        max-width: 100%;
+        padding: 1rem;
+        border-radius: 12px;
+    }
+
+    .reviews-title { font-size: 1.5rem; }
+    .review-stars { font-size: 1.1rem; }
+    .review-text { font-size: 0.95rem; }
 }

@@ -40,28 +40,93 @@
             </div>
         </div>
     </section>
+    <section class=reviews-section>
+        <div class=wrapper>
+            <h2 class=reviews-title>Reviews</h2>
+            <div class="carousel slide" data-bs-interval=5000 data-bs-ride=carousel id=reviewsCarousel>
+                <div class=carousel-inner>
+                    <div class="carousel-item active">
+                        <div class=review-card>
+                            <div class=review-stars aria-label="5 out of 5 stars">
+                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                            </div>
+                            <p class=review-text>Absolutely stunning photos! The car looks like it belongs in a magazine.</p>
+                            <div class=review-author>— Alex K.</div>
+                        </div>
+                    </div>
+                    <div class=carousel-item>
+                        <div class=review-card>
+                            <div class=review-stars aria-label="5 out of 5 stars">
+                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                            </div>
+                            <p class=review-text>Great eye for detail and composition. The rolling shots are incredible. Highly recommended!</p>
+                            <div class=review-author>— Marta S.</div>
+                        </div>
+                    </div>
+                    <div class=carousel-item>
+                        <div class=review-card>
+                            <div class=review-stars aria-label="4 out of 5 stars">
+                                <span>★</span><span>★</span><span>★</span><span>★</span><span class=star-empty>★</span>
+                            </div>
+                            <p class=review-text>Loved the results and the whole experience. Fast turnaround and fantastic edits.</p>
+                            <div class=review-author>— Daniel R.</div>
+                        </div>
+                    </div>
+                    <div class=carousel-item>
+                        <div class=review-card>
+                            <div class=review-stars aria-label="5 out of 5 stars">
+                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                            </div>
+                            <p class=review-text>Professional from start to finish. My car has never looked better in photos!</p>
+                            <div class=review-author>— Emilia P.</div>
+                        </div>
+                    </div>
+                    <div class=carousel-item>
+                        <div class=review-card>
+                            <div class=review-stars aria-label="5 out of 5 stars">
+                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                            </div>
+                            <p class=review-text>Lightning-fast delivery and amazing quality. These are going straight to my listing.</p>
+                            <div class=review-author>— Tomasz W.</div>
+                        </div>
+                    </div>
+                </div>
+                <button class=carousel-control-prev data-bs-slide=prev data-bs-target=#reviewsCarousel type=button>
+                    <span class=carousel-control-prev-icon aria-hidden=true></span>
+                    <span class=visually-hidden>Previous</span>
+                </button>
+                <button class=carousel-control-next data-bs-slide=next data-bs-target=#reviewsCarousel type=button>
+                    <span class=carousel-control-next-icon aria-hidden=true></span>
+                    <span class=visually-hidden>Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
     <section class=offers-section>
         <div class=wrapper>
             <h2 class=offers-title>Offer</h2>
+            <p class=offers-subtitle>Choose one of our great packages</p>
             <div class=offers-grid>
                 <article class=offer-card>
                     <h3>Basic Shoot</h3>
                     <ul>
                         <li>1 hour session</li>
                         <li>10 edited photos</li>
+                        <li>1 car</li>
                     </ul>
                     <p class=price>$99
-                    <button class="btn btn-primary purchase-btn">Purchase</button>
+                    <button class="btn purchase-btn">Purchase</button>
                 </article>
-                <article class=offer-card>
+                <article class="offer-card featured">
                     <h3>Pro Package</h3>
                     <ul>
                         <li>2 hour session</li>
                         <li>25 edited photos</li>
                         <li>1 location</li>
+                        <li>2 cars</li>
                     </ul>
                     <p class=price>$199
-                    <button class="btn btn-primary purchase-btn">Purchase</button>
+                    <button class="btn purchase-btn">Purchase</button>
                 </article>
                 <article class=offer-card>
                     <h3>Elite Experience</h3>
@@ -69,10 +134,22 @@
                         <li>Half-day session</li>
                         <li>50 edited photos</li>
                         <li>Multiple locations</li>
+                        <li>Shoot in motion</li>
+                        <li>3-5 cars</li>
                     </ul>
                     <p class=price>$349
-                    <button class="btn btn-primary purchase-btn">Purchase</button>
+                    <button class="btn purchase-btn">Purchase</button>
                 </article>
+            </div>
+        </div>
+    </section>
+    <section class=map-section>
+        <div class=wrapper>
+            <h2 class=map-title>Our Location</h2>
+            <div class=map-container>
+                <iframe class=map-embed loading=lazy allowfullscreen
+                    referrerpolicy=no-referrer-when-downgrade
+                    src="https://www.google.com/maps?q=Wroc%C5%82aw,Poland&output=embed"></iframe>
             </div>
         </div>
     </section>
